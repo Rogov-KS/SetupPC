@@ -1,0 +1,19 @@
+{
+    // Настройки для C++ расширения
+    "C_Cpp.default.cppStandard": "c++17",
+    "C_Cpp.default.compilerPath": "/usr/bin/g++",
+    "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+    
+    // Настройки для автоматического запуска
+    "files.associations": {
+        "*.cpp": "cpp"
+    },
+    
+    // Встроенная кнопка Run (появляется автоматически при наличии launch.json)
+    "debug.showInStatusBar": "always",
+    
+    // Настройки для быстрого запуска через задачи
+    "task.quickOpen.history": 10,
+    "task.quickOpen.detail": true
+}
+

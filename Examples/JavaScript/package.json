@@ -1,0 +1,17 @@
+{
+  "name": "calculator-example",
+  "version": "1.0.0",
+  "description": "Simple calculator example for testing VS Code extensions",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node calculator.js"
+  },
+  "keywords": ["calculator", "example"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
+

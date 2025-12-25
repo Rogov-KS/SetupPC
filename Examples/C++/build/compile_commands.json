@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/rogovk/Docs/Examples/C++/build",
+  "command": "/usr/bin/g++   -g -std=gnu++17 -o CMakeFiles/calculator.dir/main.cpp.o -c /home/rogovk/Docs/Examples/C++/main.cpp",
+  "file": "/home/rogovk/Docs/Examples/C++/main.cpp",
+  "output": "CMakeFiles/calculator.dir/main.cpp.o"
+},
+{
+  "directory": "/home/rogovk/Docs/Examples/C++/build",
+  "command": "/usr/bin/g++   -g -std=gnu++17 -o CMakeFiles/calculator.dir/calculator.cpp.o -c /home/rogovk/Docs/Examples/C++/calculator.cpp",
+  "file": "/home/rogovk/Docs/Examples/C++/calculator.cpp",
+  "output": "CMakeFiles/calculator.dir/calculator.cpp.o"
+},
+{
+  "directory": "/home/rogovk/Docs/Examples/C++/build",
+  "command": "/usr/bin/g++   -g -std=gnu++17 -o CMakeFiles/calculator_test.dir/test_calculator.cpp.o -c /home/rogovk/Docs/Examples/C++/test_calculator.cpp",
+  "file": "/home/rogovk/Docs/Examples/C++/test_calculator.cpp",
+  "output": "CMakeFiles/calculator_test.dir/test_calculator.cpp.o"
+},
+{
+  "directory": "/home/rogovk/Docs/Examples/C++/build",
+  "command": "/usr/bin/g++   -g -std=gnu++17 -o CMakeFiles/calculator_test.dir/calculator.cpp.o -c /home/rogovk/Docs/Examples/C++/calculator.cpp",
+  "file": "/home/rogovk/Docs/Examples/C++/calculator.cpp",
+  "output": "CMakeFiles/calculator_test.dir/calculator.cpp.o"
+}
+]
