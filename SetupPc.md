@@ -471,7 +471,9 @@ kubectl krew uninstall ctx ns
 #### Установка
 ```bash
 sudo snap install k9s --devmode
+echo 'alias k9s="/snap/k9s/current/bin/k9s"' >> ~/.zshrc
 ```
+**Проверка:** `k9s version`
 
 #### Обновление
 ```bash
