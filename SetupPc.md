@@ -177,6 +177,11 @@ sudo rm -rf /usr/local/go
 sed -i '/export PATH=\$PATH:\/usr\/local\/go\/bin/d' ~/.bashrc
 ```
 
+#### Установка `dlv`
+```bash
+go install -v github.com/go-delve/delve/cmd/dlv@latest
+```
+
 # Other Apps
 
 ## Как удалять приложения, установленные gdebi
